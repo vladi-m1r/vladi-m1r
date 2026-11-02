@@ -2,7 +2,7 @@
 
 ### Estudiante de Ingeniería de Sistemas
 
-Me gusta entender cómo funcionan las cosas, resolver problemas y convertir lo que aprendo en código. Estudio en la Universidad Nacional de San Agustín de Arequipa y me interesa el desarrollo web, la inteligencia artificial y los videojuegos.
+Me gusta entender cómo funcionan las cosas, resolver problemas y convertir lo que aprendo en código. Me interesa el desarrollo web, la inteligencia artificial y los videojuegos.
 
 ---
 
