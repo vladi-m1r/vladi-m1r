@@ -1,11 +1,5 @@
 # Hola, soy Vladimir 👋
 
-### Estudiante de Ingeniería de Sistemas
-
-Me gusta entender cómo funcionan las cosas, resolver problemas y convertir lo que aprendo en código. Me interesa el desarrollo web, la inteligencia artificial y los videojuegos.
-
----
-
 ## 🛠️ Tecnologías con las que trabajo
 
 **Lenguajes**
